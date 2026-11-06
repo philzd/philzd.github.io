@@ -3,222 +3,184 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Philippe Do</title>
+  <meta
+    name="description"
+    content="Philippe Do builds geospatial data and evaluation systems for robotics and autonomy."
+  />
+  <title>Philippe Do | Software Engineer &amp; Researcher</title>
   <link rel="stylesheet" href="main.css" />
 </head>
 <body class="light-theme">
-
-  <!-- Introduction -->
   <header class="hero">
     <img
       src="phil_circle.png"
       alt="Philippe Do"
       width="225"
       height="225"
-      loading="lazy"
       decoding="async"
     />
+
     <div>
       <h1>Philippe Do</h1>
+      <h2>Software Engineer &amp; Researcher</h2>
 
       <p class="muted">
-        <a href="https://github.com/philzd" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/philzd" target="_blank" rel="noopener noreferrer">GitHub</a>
       </p>
+
+      <p>I build geospatial data and evaluation systems for robotics and autonomy.</p>
 
       <p>
-        I build data and evaluation infrastructure for AI and robotics.
+        My current work focuses on UAV connectivity assessment and versioned
+        map data. I build tools to inspect predictions, map changes, and gaps
+        in historical evidence.
       </p>
-
-      <p>
-        Currently focused on multimodal datasets, evaluation systems, and human-in-the-loop workflows that help teams measure, understand, and improve intelligent systems.
-      </p>
-
     </div>
   </header>
 
-  <!-- Featured Work -->
-  <section class="section">
-    <h2>Featured Work</h2>
+  <main>
+    <section class="section">
+      <h2>Featured Work</h2>
 
-    <p class="muted">
-      Selected projects spanning multimodal datasets, evaluation systems, human-in-the-loop workflows, and ML infrastructure.
-    </p>
+      <article class="block">
+        <h3>OP-INTEL — UAV Connectivity Assessment</h3>
 
-    <article class="block">
-      <strong>Scenario Evaluation & Data Value Platform</strong><br />
-      (<a href="https://github.com/philzd/scenario-eval" target="_blank" rel="noopener">GitHub Repo</a>)
+        <p class="muted">
+          Built and deployed a cloud platform that predicts and maps 5G signal
+          strength along planned UAV routes using historical flight measurements.
+          It displays supporting evidence and gaps along the route.
+        </p>
 
-      <p class="muted">
-        Building a platform that transforms operational logs into prioritized scenarios, evaluation signals, curated datasets, and engineering insights to support model evaluation, failure analysis, and data improvement.
-      </p>
-    </article>
+        <p class="muted">
+          Alongside the platform, I am writing a research paper comparing five
+          signal-strength prediction methods. The study examines prediction
+          errors, missed weak-signal observations, and whether historical
+          evidence helps select more accurate predictions.
+        </p>
 
-    <article class="block">
-      <strong>Multimodal Robotics Data Engine</strong><br />
-      (<a href="https://github.com/philzd/robotics-data-engine" target="_blank" rel="noopener">GitHub Repo</a>)
+        <p class="muted">
+          <strong>Technologies:</strong> Python, FastAPI, PostgreSQL/PostGIS,
+          Google Cloud, Docker, Terraform<br />
+          <strong>Status:</strong> Working prototype; research paper in preparation.
+        </p>
+      </article>
 
-      <p class="muted">
-        Built a multimodal data platform that transforms raw robot video and sensor logs into aligned, versioned datasets for training and evaluation.
-        Provides scalable ingestion, timestamp alignment, data validation, dataset health metrics, and inspection workflows for reproducible dataset construction and curation.
-      </p>
-    </article>
+      <article class="block">
+        <h3>Autonomous Forklift Perception &amp; Data Pipelines</h3>
 
-    <article class="block">
-      <strong>Sentinel &mdash; Safety Evaluation Platform for Vision-Language Models</strong><br />
-      (<a href="https://tinyurl.com/sentinel-report" target="_blank" rel="noopener">Technical Report</a>)
+        <p class="muted">
+          Contributed to RetroLifts at Penn’s xLab, developing perception and data
+          pipelines spanning simulation, labeling, training, evaluation, and
+          warehouse deployment. Implemented infrastructure-based multi-camera
+          perception and EKF fusion for forklift localization. The team validated
+          the system at a Raymond Corporation facility, achieving 0.46 m RMSE
+          against motion-capture ground truth.
+        </p>
 
-      <p class="muted">
-        Built a distributed evaluation platform for vision-language models, enabling scalable robustness testing under structured perturbations and surfacing failure modes in safety-critical scenarios with Ray-based parallel execution and structured reporting.
-      </p>
-    </article>
+        <p>
+          <a href="https://xlab.upenn.edu/retrolifts/" target="_blank" rel="noopener noreferrer">RetroLifts project website</a>
+        </p>
+      </article>
 
-    <article class="block">
-      <strong>Serial Load: Visual Safety Benchmark for Vision-Language Models</strong><br />
-      (<a href="https://tinyurl.com/serial-load-benchmark" target="_blank" rel="noopener">Paper</a>)
+      <article class="block">
+        <h3>Versioned Map Data &amp; Route Change Assessment</h3>
 
-      <p class="muted">
-        Developed a controlled benchmark probing how increasing visual reasoning load affects safety judgments, highlighting uncertainty and rare false-safe failures missed by standard accuracy metrics.
-      </p>
-    </article>
+        <p class="muted">
+          Built a tool that compares historical OpenStreetMap snapshots and
+          flags changes near planned routes. It preserves source versions
+          so users can inspect the evidence behind each change.
+        </p>
 
-    <article class="block">
-      <strong>Multimodal Dataset Review & Labeling Tool</strong><br />
-      (<a href="https://github.com/philzd/robotics-dataset-review-tool" target="_blank" rel="noopener">GitHub Repo</a>)
+        <p class="muted">
+          The project demonstrates a map-data review workflow relevant to robotics
+          planning. Changes represent edits to the map dataset, not verified
+          changes in the physical world.
+        </p>
 
-      <p class="muted">
-        Built a full-stack dataset review and labeling tool for robotics data, enabling engineers to inspect, filter, and annotate trajectory episodes through a FastAPI backend and React interface.
-      </p>
-    </article>
+        <p class="muted">
+          <strong>Technologies:</strong> Python, PostgreSQL/PostGIS, Docker
+        </p>
+      </article>
+    </section>
 
-    <article class="block">
-      <strong>Kubernetes-Deployed ML Inference Service (FastAPI + Ray)</strong><br />
-      (<a href="https://github.com/philzd/k8s-ml-inference-service" target="_blank" rel="noopener">GitHub Repo</a>)
+    <section class="section">
+      <h2>Additional Work</h2>
 
-      <p class="muted">
-        Built a production-style ML inference service using FastAPI, Ray, and Kubernetes with batching, backpressure, autoscaling, health checks, and operational metrics.
-      </p>
-    </article>
+      <article class="block">
+        <h3>Multimodal Robotics Data Engine</h3>
 
-    <article class="block">
-      <strong>Robotics Perception &amp; Data Infrastructure &mdash; xLab (Safe Autonomous Systems Lab) / University of Pennsylvania</strong><br />
-      (<a href="https://xlab.upenn.edu/retrolifts/" target="_blank" rel="noopener">Project Website</a>)
+        <p class="muted">
+          Converts robot video and sensor logs into aligned, validated,
+          versioned datasets for training and evaluation.
+        </p>
 
-      <p class="muted">
-        Developed a multi-camera BEV perception system and multimodal ML infrastructure for autonomous forklifts, supporting dataset generation, training, evaluation, and deployment across simulation and real-world environments.
-      </p>
-    </article>
+        <p>
+          <a href="https://github.com/philzd/robotics-data-engine" target="_blank" rel="noopener noreferrer">GitHub repository</a>
+        </p>
+      </article>
 
-    <article class="block">
-      <strong>VidFlow &mdash; Scalable Robotics Video Compression &amp; Evaluation Pipeline</strong><br />
-      (<a href="https://tinyurl.com/vidflow-report" target="_blank" rel="noopener">Technical Report</a>)
+      <article class="block">
+        <h3>Sentinel — Vision-Language Model Evaluation</h3>
 
-      <p class="muted">
-        Developed a distributed video evaluation pipeline for robotics data, measuring how compression affects visual and semantic quality to support large-scale storage and ingestion decisions.
-      </p>
-    </article>
+        <p class="muted">
+          A Ray-based platform for testing model robustness under visual
+          perturbations and investigating performance degradation.
+        </p>
 
-    <article class="block">
-      <strong>Synthetic EHR ETL Pipeline (Synthea + Databricks)</strong><br />
-      (<a href="https://github.com/philzd/synthetic-ehr-etl-pipeline" target="_blank" rel="noopener">GitHub Repo</a>)
+        <p>
+          <a href="https://tinyurl.com/sentinel-report" target="_blank" rel="noopener noreferrer">Technical report</a>
+        </p>
+      </article>
 
-      <p class="muted">
-        Built a production-style healthcare data pipeline in Databricks using PySpark, transforming synthetic EHR data into validated, analytics-ready datasets with a Bronze/Silver/Gold architecture.
-        Implemented schema standardization, distributed transformations, and data quality checks (referential integrity, temporal validation) with structured validation outputs for downstream analytics.
-      </p>
-    </article>
+      <article class="block">
+        <h3>Kubernetes ML Inference Service</h3>
 
-    <article class="block">
-      <strong>Synthetic EHR Analytics Pipeline (Snowflake)</strong><br />
-      (<a href="https://github.com/philzd/synthetic-ehr-analytics-pipeline-snowflake" target="_blank" rel="noopener">GitHub Repo</a>)
+        <p class="muted">
+          A FastAPI and Ray inference service with batching, backpressure,
+          autoscaling, health checks, and operational metrics.
+        </p>
 
-      <p class="muted">
-        Built a SQL-based analytics pipeline in Snowflake, transforming synthetic EHR data into validated, analytics-ready tables.
-        Designed relational data models and transformation layers, and implemented data quality checks (referential integrity, null/duplicate detection, temporal validation) to ensure consistency for downstream analytics.
-      </p>
-    </article>
+        <p>
+          <a href="https://github.com/philzd/k8s-ml-inference-service" target="_blank" rel="noopener noreferrer">GitHub repository</a>
+        </p>
+      </article>
+    </section>
 
-    <article class="block">
-      <strong>Production Data Platform &mdash; Star World Investments</strong>
+    <section class="section">
+      <h2>Education</h2>
 
-      <p class="muted">
-        Designed, built, and operated production ETL pipelines, Airflow DAGs, and data validation systems supporting investment research, operational analytics, reporting, and forecasting workflows.
-      </p>
-    </article>
-  </section>
+      <article class="block">
+        <h3>University of Pennsylvania</h3>
 
-  <!-- Education -->
-  <section class="section">
-    <h2>Education</h2>
+        <p class="muted">
+          MSE in Robotics<br />
+          MSE in Computer &amp; Information Science
+        </p>
+      </article>
 
-    <article class="block">
-      <strong>University of Pennsylvania</strong><br />
-      <span class="muted">
-        MSE Robotics
-      </span>
-    </article>
+      <article class="block">
+        <h3>Johns Hopkins University</h3>
+        <p class="muted">BA in Economics</p>
+      </article>
+    </section>
 
-    <article class="block">
-      <strong>University of Pennsylvania</strong><br />
-      <span class="muted">
-        MSE Computer &amp; Information Science
-      </span>
-    </article>
+    <section class="section">
+      <h2>Teaching &amp; Recognition</h2>
 
-    <article class="block">
-      <strong>Johns Hopkins University</strong><br />
-      <span class="muted">
-        BA Economics
-      </span>
-    </article>
+      <article class="block">
+        <h3>Head Teaching Assistant — University of Pennsylvania</h3>
 
-  </section>
+        <p class="muted">
+          Computer Vision &amp; Computational Photography, five semesters.<br />
+          Penn Global Seminar: AI &amp; Robotics, Spring 2024.
+        </p>
 
-  <!-- Teaching -->
-  <section class="section">
-    <h2>Teaching</h2>
-
-    <article class="block">
-      <strong>Head Teaching Assistant &mdash; CIS 5810 Computer Vision &amp; Computational Photography</strong><br />
-      <span class="muted">University of Pennsylvania (5 semesters)</span>
-
-      <!-- <div class="tags" aria-label="Teaching tags">
-        <span class="tag">Mentorship</span>
-        <span class="tag">Leadership</span>
-        <span class="tag">Computer Vision</span>
-      </div> -->
-    </article>
-
-    <article class="block">
-      <strong>Head Teaching Assistant &mdash; ENGR 2900 Penn Global Seminar: AI &amp; Robotics</strong><br />
-      <span class="muted">University of Pennsylvania (Spring 2024)</span>
-
-      <!-- <div class="tags" aria-label="Teaching tags">
-        <span class="tag">Robotics</span>
-        <span class="tag">Teaching</span>
-        <span class="tag">Mentorship</span>
-      </div> -->
-    </article>
-  </section>
-
-  <!-- Awards -->
-  <section class="section">
-    <h2>Awards</h2>
-
-    <article class="block">
-      <strong>TA Award for Excellence (Student-Nominated)</strong>
-      <span class="muted">— CIS 5810 Computer Vision &amp; Computational Photography (Summer 2022)</span>
-
-      <!-- <div class="tags" aria-label="Award tags">
-        <span class="tag">Teaching</span>
-        <span class="tag">Student-nominated</span>
-      </div> -->
-    </article>
-  </section>
-
-  <!-- Footer / Contact -->
-  <footer class="footer">
-    <!-- <span>Contact: <a href="mailto:philzd7@gmail.com">philzd7@gmail.com</a></span> -->
-  </footer>
-
+        <p class="muted">
+          <strong>TA Award for Excellence in Student Support</strong><br />
+          Computer Vision &amp; Computational Photography, Summer 2022.
+        </p>
+      </article>
+    </section>
+  </main>
 </body>
 </html>
