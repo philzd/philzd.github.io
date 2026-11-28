@@ -25,15 +25,22 @@
       <h2>Software Engineer &amp; Researcher</h2>
 
       <p class="muted">
-        <a href="https://github.com/philzd" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a
+          href="https://github.com/philzd"
+          target="_blank"
+          rel="noopener noreferrer"
+        >GitHub</a>
       </p>
 
-      <p>I build geospatial data and evaluation systems for robotics and autonomy.</p>
+      <p>
+        I build geospatial data and evaluation systems for robotics
+        and autonomy.
+      </p>
 
       <p>
-        My current work focuses on UAV connectivity assessment and versioned
-        map data. I build tools to inspect predictions, map changes, and gaps
-        in historical evidence.
+        My current work focuses on geospatial infrastructure, UAV
+        connectivity assessment, and route planning for autonomous
+        systems operating in changing environments.
       </p>
     </div>
   </header>
@@ -43,55 +50,27 @@
       <h2>Featured Work</h2>
 
       <article class="block">
-        <h3>OP-INTEL — UAV Connectivity Assessment</h3>
-
-        <p class="muted">
-          Built and deployed a cloud platform that predicts and maps 5G signal
-          strength along planned UAV routes using historical flight measurements.
-          It displays supporting evidence and gaps along the route.
-        </p>
-
-        <p class="muted">
-          Alongside the platform, I am writing a research paper comparing five
-          signal-strength prediction methods. The study examines prediction
-          errors, missed weak-signal observations, and whether historical
-          evidence helps select more accurate predictions.
-        </p>
-
-        <p class="muted">
-          <strong>Technologies:</strong> Python, FastAPI, PostgreSQL/PostGIS,
-          Google Cloud, Docker, Terraform<br />
-          <strong>Status:</strong> Working prototype; research paper in preparation.
-        </p>
-      </article>
-
-            <article class="block">
         <h3>Autonomy Map Platform</h3>
 
         <p class="muted">
-          Built a versioned geospatial map service that detects obstacle
-          changes, identifies affected UAV routes, and visualizes
-          intersecting route segments.
+          Built a versioned geospatial data and route planning platform.
+          It detects obstacle changes across map versions, identifies
+          affected UAV routes, and supports replanning, spatial validation,
+          and route revision history.
         </p>
 
         <p class="muted">
-          Supports A* route planning and replanning around modeled obstacles,
-          with PostGIS intersection checks and route revision history.
-          Validated grid-path costs against Dijkstra’s algorithm.
-        </p>
-
-        <p class="muted">
-          In a benchmark using 10,000 synthetic routes with 1% of obstacles
-          changed, delta-based reassessment reduced median reassessment
-          latency by 6.5% compared with optimized full reassessment,
-          with zero assessment mismatches.
+          Benchmarked incremental route reassessment across 10,000
+          synthetic routes, achieving 6.5% lower median reassessment
+          latency than optimized full reassessment when 1% of obstacles
+          changed, with zero assessment mismatches.
         </p>
 
         <p class="muted">
           <strong>Technologies:</strong> Python, PostgreSQL/PostGIS,
           FastAPI, Docker<br />
-          <strong>Scope:</strong> Engineering prototype using synthetic
-          maps and routes; not validated for operational flight planning.
+          <strong>Status:</strong> Working prototype with synthetic
+          scenarios and documented benchmarks.
         </p>
 
         <p>
@@ -104,39 +83,49 @@
       </article>
 
       <article class="block">
-        <h3>Autonomous Forklift Perception &amp; Data Pipelines</h3>
+        <h3>OP-INTEL — UAV Connectivity Assessment</h3>
 
         <p class="muted">
-          Contributed to RetroLifts at Penn’s xLab, developing perception and data
-          pipelines spanning simulation, labeling, training, evaluation, and
-          warehouse deployment. Implemented infrastructure-based multi-camera
-          perception and EKF fusion for forklift localization. The team validated
-          the system at a Raymond Corporation facility, achieving 0.46 m RMSE
-          against motion-capture ground truth.
+          Built and deployed a cloud platform that predicts and maps
+          5G signal strength along planned UAV routes using historical
+          flight measurements. It displays supporting evidence and
+          gaps along the route.
         </p>
 
-        <p>
-          <a href="https://xlab.upenn.edu/retrolifts/" target="_blank" rel="noopener noreferrer">RetroLifts project website</a>
+        <p class="muted">
+          Alongside the platform, I am writing a research paper comparing
+          five signal-strength prediction methods. The study examines
+          prediction errors, missed weak-signal observations, and whether
+          historical evidence helps select more accurate predictions.
+        </p>
+
+        <p class="muted">
+          <strong>Technologies:</strong> Python, FastAPI,
+          PostgreSQL/PostGIS, Google Cloud, Docker, Terraform<br />
+          <strong>Status:</strong> Working prototype; research paper
+          in preparation.
         </p>
       </article>
 
       <article class="block">
-        <h3>Versioned Map Data &amp; Route Change Assessment</h3>
+        <h3>Autonomous Forklift Perception &amp; Data Pipelines</h3>
 
         <p class="muted">
-          Built a tool that compares historical OpenStreetMap snapshots and
-          flags changes near planned routes. It preserves source versions
-          so users can inspect the evidence behind each change.
+          Contributed to RetroLifts at Penn’s xLab, developing perception
+          and data pipelines spanning simulation, labeling, training,
+          evaluation, and warehouse deployment. Implemented
+          infrastructure-based multi-camera perception and EKF fusion
+          for forklift localization. The team validated the system at
+          a Raymond Corporation facility, achieving 0.46 m RMSE against
+          motion-capture ground truth.
         </p>
 
-        <p class="muted">
-          The project demonstrates a map-data review workflow relevant to robotics
-          planning. Changes represent edits to the map dataset, not verified
-          changes in the physical world.
-        </p>
-
-        <p class="muted">
-          <strong>Technologies:</strong> Python, PostgreSQL/PostGIS, Docker
+        <p>
+          <a
+            href="https://xlab.upenn.edu/retrolifts/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >RetroLifts project website</a>
         </p>
       </article>
     </section>
@@ -153,7 +142,11 @@
         </p>
 
         <p>
-          <a href="https://github.com/philzd/robotics-data-engine" target="_blank" rel="noopener noreferrer">GitHub repository</a>
+          <a
+            href="https://github.com/philzd/robotics-data-engine"
+            target="_blank"
+            rel="noopener noreferrer"
+          >GitHub repository</a>
         </p>
       </article>
 
@@ -166,7 +159,11 @@
         </p>
 
         <p>
-          <a href="https://tinyurl.com/sentinel-report" target="_blank" rel="noopener noreferrer">Technical report</a>
+          <a
+            href="https://tinyurl.com/sentinel-report"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Technical report</a>
         </p>
       </article>
 
@@ -179,7 +176,11 @@
         </p>
 
         <p>
-          <a href="https://github.com/philzd/k8s-ml-inference-service" target="_blank" rel="noopener noreferrer">GitHub repository</a>
+          <a
+            href="https://github.com/philzd/k8s-ml-inference-service"
+            target="_blank"
+            rel="noopener noreferrer"
+          >GitHub repository</a>
         </p>
       </article>
     </section>
@@ -198,7 +199,10 @@
 
       <article class="block">
         <h3>Johns Hopkins University</h3>
-        <p class="muted">BA in Economics</p>
+
+        <p class="muted">
+          BA in Economics
+        </p>
       </article>
     </section>
 
@@ -209,7 +213,8 @@
         <h3>Head Teaching Assistant — University of Pennsylvania</h3>
 
         <p class="muted">
-          Computer Vision &amp; Computational Photography, five semesters.<br />
+          Computer Vision &amp; Computational Photography,
+          five semesters.<br />
           Penn Global Seminar: AI &amp; Robotics, Spring 2024.
         </p>
 
