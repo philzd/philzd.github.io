@@ -65,6 +65,44 @@
         </p>
       </article>
 
+            <article class="block">
+        <h3>Autonomy Map Platform</h3>
+
+        <p class="muted">
+          Built a versioned geospatial map service that detects obstacle
+          changes, identifies affected UAV routes, and visualizes
+          intersecting route segments.
+        </p>
+
+        <p class="muted">
+          Supports A* route planning and replanning around modeled obstacles,
+          with PostGIS intersection checks and route revision history.
+          Validated grid-path costs against Dijkstra’s algorithm.
+        </p>
+
+        <p class="muted">
+          In a benchmark using 10,000 synthetic routes with 1% of obstacles
+          changed, delta-based reassessment reduced median reassessment
+          latency by 6.5% compared with optimized full reassessment,
+          with zero assessment mismatches.
+        </p>
+
+        <p class="muted">
+          <strong>Technologies:</strong> Python, PostgreSQL/PostGIS,
+          FastAPI, Docker<br />
+          <strong>Scope:</strong> Engineering prototype using synthetic
+          maps and routes; not validated for operational flight planning.
+        </p>
+
+        <p>
+          <a
+            href="https://github.com/philzd/autonomy-map-platform"
+            target="_blank"
+            rel="noopener noreferrer"
+          >GitHub repository</a>
+        </p>
+      </article>
+
       <article class="block">
         <h3>Autonomous Forklift Perception &amp; Data Pipelines</h3>
 
