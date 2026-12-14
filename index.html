@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta
     name="description"
-    content="Philippe Do builds geospatial data and evaluation systems for robotics and autonomy."
+    content="Philippe Do builds data infrastructure and evaluation systems for robotics and autonomy."
   />
   <title>Philippe Do | Software Engineer &amp; Researcher</title>
   <link rel="stylesheet" href="main.css" />
@@ -24,23 +24,14 @@
       <h1>Philippe Do</h1>
       <h2>Software Engineer &amp; Researcher</h2>
 
+      <p>
+        I build data infrastructure and evaluation systems for robotics and
+        autonomy, with a focus on recording pipelines, geospatial systems,
+        and UAV connectivity.
+      </p>
+
       <p class="muted">
-        <a
-          href="https://github.com/philzd"
-          target="_blank"
-          rel="noopener noreferrer"
-        >GitHub</a>
-      </p>
-
-      <p>
-        I build geospatial data and evaluation systems for robotics
-        and autonomy.
-      </p>
-
-      <p>
-        My current work focuses on geospatial infrastructure, UAV
-        connectivity assessment, and route planning for autonomous
-        systems operating in changing environments.
+        <a href="https://github.com/philzd">GitHub</a>
       </p>
     </div>
   </header>
@@ -50,82 +41,83 @@
       <h2>Featured Work</h2>
 
       <article class="block">
+        <h3>Robotics Recording Data Platform</h3>
+
+        <p class="muted">
+          Validates robot video and telemetry, lets users search for episodes
+          by task and quality, and publishes versioned datasets with verified
+          readback from Google Cloud Storage.
+        </p>
+
+        <p class="muted">
+          Cut verification time by <strong>36%</strong>, from 40.7 to
+          26.0 seconds, across 500 distinct episodes using two local Ray
+          workers. A local transfer queue resumed an interrupted 68.6 MB
+          transfer without resending data and prevented duplicate catalog
+          entries when the recording was delivered twice.
+        </p>
+
+        <p>
+          <a href="https://github.com/philzd/robotics-recording-data-platform">
+            View the recording platform on GitHub
+          </a>
+        </p>
+      </article>
+
+      <article class="block">
         <h3>Autonomy Map Platform</h3>
 
         <p class="muted">
-          Built a versioned geospatial data and route planning platform.
-          It detects obstacle changes across map versions, identifies
-          affected UAV routes, and supports replanning, spatial validation,
-          and route revision history.
+          A Python and PostGIS service that tracks obstacle changes across
+          map versions, identifies affected UAV routes, validates A* detours,
+          and preserves route revision history.
         </p>
 
         <p class="muted">
-          Benchmarked incremental route reassessment across 10,000
-          synthetic routes, achieving 6.5% lower median reassessment
-          latency than optimized full reassessment when 1% of obstacles
-          changed, with zero assessment mismatches.
-        </p>
-
-        <p class="muted">
-          <strong>Technologies:</strong> Python, PostgreSQL/PostGIS,
-          FastAPI, Docker<br />
-          <strong>Status:</strong> Working prototype with synthetic
-          scenarios and documented benchmarks.
+          Incremental reassessment reduced median latency by
+          <strong>6.5%</strong> compared with optimized full reassessment
+          on 10,000 synthetic routes when 1% of obstacles changed, with
+          zero assessment mismatches.
         </p>
 
         <p>
-          <a
-            href="https://github.com/philzd/autonomy-map-platform"
-            target="_blank"
-            rel="noopener noreferrer"
-          >GitHub repository</a>
+          <a href="https://github.com/philzd/autonomy-map-platform">
+            View the map platform on GitHub
+          </a>
         </p>
       </article>
 
       <article class="block">
-        <h3>OP-INTEL — UAV Connectivity Assessment</h3>
+        <h3>UAV Connectivity Assessment</h3>
 
         <p class="muted">
-          Built and deployed a cloud platform that predicts and maps
-          5G signal strength along planned UAV routes using historical
-          flight measurements. It displays supporting evidence and
-          gaps along the route.
+          A cloud platform that uses historical flight measurements to map
+          predicted 5G signal strength along planned UAV routes and highlight
+          gaps in the available evidence. A replay view compares predictions
+          with measurements from a held-out flight.
         </p>
 
         <p class="muted">
-          Alongside the platform, I am writing a research paper comparing
-          five signal-strength prediction methods. The study examines
-          prediction errors, missed weak-signal observations, and whether
-          historical evidence helps select more accurate predictions.
-        </p>
-
-        <p class="muted">
-          <strong>Technologies:</strong> Python, FastAPI,
-          PostgreSQL/PostGIS, Google Cloud, Docker, Terraform<br />
-          <strong>Status:</strong> Working prototype; research paper
-          in preparation.
+          <em>Research paper in preparation.</em> The study compares five
+          prediction methods on held-out recordings and examines prediction
+          error, missed weak-signal observations, and whether historical
+          evidence helps select more accurate predictions.
         </p>
       </article>
 
       <article class="block">
-        <h3>Autonomous Forklift Perception &amp; Data Pipelines</h3>
+        <h3>RetroLifts · Autonomous Forklift Perception</h3>
 
         <p class="muted">
-          Contributed to RetroLifts at Penn’s xLab, developing perception
-          and data pipelines spanning simulation, labeling, training,
-          evaluation, and warehouse deployment. Implemented
-          infrastructure-based multi-camera perception and EKF fusion
-          for forklift localization. The team validated the system at
-          a Raymond Corporation facility, achieving 0.46 m RMSE against
-          motion-capture ground truth.
+          Developed perception and data pipelines at Penn’s xLab and
+          implemented multi-camera perception and sensor fusion for forklift
+          localization. The team validated the system at a Raymond Corporation
+          facility, achieving <strong>0.46 m RMSE</strong> against motion-capture
+          ground truth.
         </p>
 
         <p>
-          <a
-            href="https://xlab.upenn.edu/retrolifts/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >RetroLifts project website</a>
+          <a href="https://xlab.upenn.edu/retrolifts/">RetroLifts project website</a>
         </p>
       </article>
     </section>
@@ -134,36 +126,15 @@
       <h2>Additional Work</h2>
 
       <article class="block">
-        <h3>Multimodal Robotics Data Engine</h3>
+        <h3>Sentinel · Vision-Language Model Evaluation</h3>
 
         <p class="muted">
-          Converts robot video and sensor logs into aligned, validated,
-          versioned datasets for training and evaluation.
+          A Ray-based platform for measuring how visual perturbations affect
+          vision-language model performance.
         </p>
 
         <p>
-          <a
-            href="https://github.com/philzd/robotics-data-engine"
-            target="_blank"
-            rel="noopener noreferrer"
-          >GitHub repository</a>
-        </p>
-      </article>
-
-      <article class="block">
-        <h3>Sentinel — Vision-Language Model Evaluation</h3>
-
-        <p class="muted">
-          A Ray-based platform for testing model robustness under visual
-          perturbations and investigating performance degradation.
-        </p>
-
-        <p>
-          <a
-            href="https://tinyurl.com/sentinel-report"
-            target="_blank"
-            rel="noopener noreferrer"
-          >Technical report</a>
+          <a href="https://tinyurl.com/sentinel-report">Sentinel technical report</a>
         </p>
       </article>
 
@@ -176,11 +147,9 @@
         </p>
 
         <p>
-          <a
-            href="https://github.com/philzd/k8s-ml-inference-service"
-            target="_blank"
-            rel="noopener noreferrer"
-          >GitHub repository</a>
+          <a href="https://github.com/philzd/k8s-ml-inference-service">
+            View the inference service on GitHub
+          </a>
         </p>
       </article>
     </section>
@@ -193,16 +162,14 @@
 
         <p class="muted">
           MSE in Robotics<br />
-          MSE in Computer &amp; Information Science
+          MSE in Computer &amp; Information Science<br />
         </p>
       </article>
 
       <article class="block">
         <h3>Johns Hopkins University</h3>
 
-        <p class="muted">
-          BA in Economics
-        </p>
+        <p class="muted">BA in Economics</p>
       </article>
     </section>
 
@@ -210,12 +177,11 @@
       <h2>Teaching &amp; Recognition</h2>
 
       <article class="block">
-        <h3>Head Teaching Assistant — University of Pennsylvania</h3>
+        <h3>Head Teaching Assistant · University of Pennsylvania</h3>
 
         <p class="muted">
-          Computer Vision &amp; Computational Photography,
-          five semesters.<br />
-          Penn Global Seminar: AI &amp; Robotics, Spring 2024.
+          Computer Vision &amp; Computational Photography, five semesters.<br />
+          Penn Global Seminar in AI &amp; Robotics, Spring 2024.
         </p>
 
         <p class="muted">
