@@ -50,6 +50,23 @@
           readback from Google Cloud Storage.
         </p>
 
+        <figure style="margin: 1rem 0;">
+          <img
+            src="robotics-recording-episode.webp"
+            alt="Simulated ALOHA cube transfer at 2 seconds beside a chart of the left waist joint angle."
+            width="1440"
+            height="672"
+            loading="lazy"
+            decoding="async"
+            style="display: block; width: 100%; max-width: 500px; height: auto;"
+          />
+          <figcaption class="muted" style="margin-top: 0.5rem;">
+            Verified readback of one simulated ALOHA episode with 400 telemetry
+            rows and 400 video frames. The chart marks the left waist joint
+            angle at the moment shown in the camera frame.
+          </figcaption>
+        </figure>
+
         <p class="muted">
           Cut verification time by <strong>36%</strong>, from 40.7 to
           26.0 seconds, across 500 distinct episodes using two local Ray
@@ -74,6 +91,33 @@
           and preserves route revision history.
         </p>
 
+        <figure style="margin: 1rem 0;">
+          <video
+            controls
+            playsinline
+            preload="metadata"
+            width="670"
+            height="494"
+            aria-label="Simulated drone delivery rerouted around a crane at Rittenhouse Square"
+            aria-describedby="rittenhouse-replay-caption"
+            style="display: block; width: 100%; max-width: 500px; height: auto;"
+          >
+            <source src="rittenhouse-crane-detour.mp4" type="video/mp4" />
+            <a href="rittenhouse-crane-detour.mp4">
+              Watch the Rittenhouse Square replay
+            </a>
+          </video>
+          <figcaption
+            id="rittenhouse-replay-caption"
+            class="muted"
+            style="margin-top: 0.5rem;"
+          >
+            A simulated crane swings across the original delivery route (red)
+            at Rittenhouse Square. The drone follows a validated 150.05 m
+            detour (blue) from pickup to the same drop-off point.
+          </figcaption>
+        </figure>
+
         <p class="muted">
           Incremental reassessment reduced median latency by
           <strong>6.5%</strong> compared with optimized full reassessment
@@ -97,6 +141,27 @@
           gaps in the available evidence. A replay view compares predictions
           with measurements from a held-out flight.
         </p>
+
+        <figure style="margin: 1rem 0;">
+          <a
+            href="uav-connectivity-replay.png"
+            aria-label="Open the full-size UAV connectivity replay screenshot"
+            style="display: block; max-width: 500px;"
+          >
+            <img
+              src="uav-connectivity-replay.png"
+              alt="3D flight path colored by predicted signal strength, with predicted and measured 5G readings for one selected point."
+              loading="lazy"
+              decoding="async"
+              style="display: block; width: 100%; height: auto;"
+            />
+          </a>
+          <figcaption class="muted" style="margin-top: 0.5rem;">
+            Replay of a held-out 50 m AERPAW flight. At the selected point,
+            the model predicted −99 dBm and the drone measured −108 dBm,
+            a <strong>9 dB overestimate</strong>.
+          </figcaption>
+        </figure>
 
         <p class="muted">
           <em>Research paper in preparation.</em> The study compares five
